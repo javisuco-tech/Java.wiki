@@ -14,7 +14,7 @@ Para configurarlo será necesario configurar una variable de entorno **JAXB_HOME
 
 Con esto, se pueden utilizar las herramienta de generación de clases a partir de un xsd (xjc.bat) y generación de un esquema a partir del xml (schemagen.bat)
 
-### Generar clases Java a partir del xsd
+### Clases Java a partir del xsd
 
 **Se ejecuta el comando:**
 

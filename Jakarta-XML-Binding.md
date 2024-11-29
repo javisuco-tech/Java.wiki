@@ -1,4 +1,4 @@
-## Permite la manipulación de objetos XML.
+Permite la manipulación de objetos XML.
 
 Para instalarlo será necesario descargarlo de la siguiente dirección:
 
